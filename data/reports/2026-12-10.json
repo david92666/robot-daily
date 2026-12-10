@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-10",
+  "edition": "8条 · 产品产业6条／研究2条",
+  "updated": "10:16",
+  "intro": "整机新品开始把交互配置和多机分工放到更突出的位置：银河通用升级ET1开发工具，普渡以D9和不同形态机器人搭建商场演示。灵巧手维护、低价视觉模组、训练数据及仿真工具也出现具体产品和合作增量，为选型提供更多线索。研究端则需同时看收益与代价：AgentMimic减少重训但推理开销很大，HWM-0的任务进度与完整成功率仍有差距。",
+  "items": [
+    {
+      "title": "新品｜国内｜银河星仔ET1升级交互工具，全尺寸人形首次揭晓",
+      "date": "12月9日发布",
+      "body": "银河通用生态大会公布ET1交互与开发流程升级：可配置角色、知识和任务，支持视频、动捕学习及实时模仿，通过APP、Robot Studio和PAD群控管理，并以自然语言设计行为、仿真预览后部署真机。大会还发布具备补货及现制饮食能力的Store Plus+，首次揭晓另一款新一代全尺寸人形；该新品型号参数、价格和交付时间尚未公布。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "澎湃新闻现场报道",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34662499"
+        },
+        {
+          "label": "TMT星球大会完整报道",
+          "url": "https://www.ichaoqi.com/caijing/2026/1209/91717.html"
+        }
+      ]
+    },
+    {
+      "title": "双足人形｜国内出海｜普渡升级版D9在GITEX国际首展",
+      "date": "12月8日发布；12月9日报道",
+      "body": "升级版全尺寸双足PUDU D9首次面向国际观众亮相，发布稿强调轻量高强结构、PuduFM模型与PuduAgent，以及移动、仿生操作和交互。Smart Mall展区同时展示D7取箱、T300运输等分工，呈现多种机器人配合的商业场景。这次增量是升级版国际首展与协作展示，尚未公布D9升级参数差异、售价或新增客户交付。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "普渡发布稿",
+          "url": "https://www.roboticstomorrow.com/news/2026/12/08/pudu-robotics-debuts-upgraded-pudu-d9-humanoid-showcases-multi-robot-smart-mall-at-gitex-global-2026/27491"
+        }
+      ]
+    },
+    {
+      "title": "灵巧手｜海外发布｜Hyperhands F1采用无销柔性关节",
+      "date": "12月9日报道",
+      "body": "Hyperhands在迪拜展示F1腱绳驱动灵巧手，按厂商规格共有37个自由度，其中19个主动控制。柔性无销关节、复合腱绳布线与跨关节弹性设计配合指尖及手掌触觉，用于贴合物体并吸收碰撞。厂商称单根腱绳可在3分钟内更换，维护便利性成为新品卖点；实际耐久表现、报价和客户验收仍待披露。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "Robotics & Automation News发布报道及厂商规格",
+          "url": "https://roboticsandautomationnews.com/2026/12/09/hyperhands-unveils-worlds-first-pin-free-bionic-dexterous-robotic-hand/107744/"
+        }
+      ]
+    },
+    {
+      "title": "数据供应｜国内｜觅蜂为Poke-Aurora提供具身训练数据",
+      "date": "12月9日披露",
+      "body": "证券时报人民财讯披露，觅蜂科技为破壳机器人RoboAPI背后的世界动作模型Poke-Aurora提供具身数据，支持模型训练及零样本泛化。相比已有的API上线消息，本次明确了其训练数据供应关系，也提供了观察第三方数据服务如何进入机器人模型开发的具体案例。报道未披露数据规模、合同金额或效果对照，后续需看供应质量与模型增益之间的关系。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "证券时报人民财讯",
+          "url": "https://stcn.com/article/detail/4373701.html"
+        }
+      ]
+    },
+    {
+      "title": "产业工具｜海外｜AMD收购Robotec.ai，连接仿真与硬件选型",
+      "date": "12月7日公告｜近期补充",
+      "body": "AMD宣布已收购波兰Robotec.ai，后者整合开源及商业仿真工具，覆盖数字孪生、物理仿真和硬件在环测试。AMD希望开发者在确定设计前，模拟软件在不同AMD硬件上的运行，评估响应时延、功耗与计算任务分配。仿真因此向硬件选型环节延伸，可能减少后期集成返工；实际节省的开发时间和成本尚无量化结果。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "AMD官方公告",
+          "url": "https://newsroom.amd.com/news/amd-deal-advances-physical-ai-robotics-simulation/"
+        }
+      ]
+    },
+    {
+      "title": "视觉模组｜海外｜MagikEye预告Pico，计划零售价低于50美元",
+      "date": "12月9日公告｜CES 2027新品预告",
+      "body": "MagikEye公告，硬币大小的Pico将3D点云与2D红外图像集成在单个USB设备中，经工厂标定，一个接口完成供电、控制和数据传输，面向空间定位、人机交互及机器人原型开发。产品已在深圳Maker Faire预览，计划在CES 2027全球推介。低于50美元是计划零售价，供货和订购细节将另行公布，精度及复杂光照表现仍需验证。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "Business Wire公司公告（Yahoo转载）",
+          "url": "https://finance.yahoo.com/technology/ai/articles/magikeye-introduces-pico-ces-2027-140000922.html"
+        }
+      ]
+    },
+    {
+      "title": "算法研究｜海外｜让旧控制器适配新双足：AgentMimic编辑策略权重",
+      "date": "12月8日预印本",
+      "body": "USC的AgentMimic让四类大语言模型智能体读取网络、仿真探查、编辑权重并做压力测试，将G1控制器迁移到H2，免去梯度训练。SONIC在67953段动作的仿真测试中，归一化跟踪回报约从0.16升至0.80；H2真机展示行走、单腿平衡、高踢等动作。它有望减少换本体重训，但编辑过程用了约15.49亿token，且没有同口径实机基线；免训练并不意味着低成本。作者已公开代码及构建说明。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "预印本全文",
+          "url": "https://arxiv.org/html/2612.12289v1"
+        },
+        {
+          "label": "作者公开代码与构建说明",
+          "url": "https://github.com/jasoon-chen/AgentMimic"
+        }
+      ]
+    },
+    {
+      "title": "模型研究｜国内｜让机器人边预测边行动：HWM-0融合视频经验与动作学习",
+      "date": "12月9日发布",
+      "body": "地平线HWM-0将任务理解、世界预测和动作生成放入统一架构，从人类视频、机器人演示与仿真中学习。动作分支读取预测特征，无需等待完整未来视频生成，项目展示了装灯泡、熨烫折叠及挂衣等真机任务。DROID八任务平均进度为75.75%，完整成功率为35%，显示推进任务与完成任务仍有明显差距。完整技术报告和API仍待发布，部署时延及复现条件需继续核对。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "地平线原始项目",
+          "url": "https://horizonrobotics.github.io/HWM/"
+        },
+        {
+          "label": "官方资源仓库",
+          "url": "https://github.com/HorizonRobotics/HWM"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    "银河全尺寸新品和D9公布参数、定价或买方部署记录后，复查功能增量、接管条件与交付阶段。",
+    "F1出现耐久测试或客户验收、Pico公布订购入口后，核对维护成本、供货和复杂环境性能。",
+    "HWM-0发布完整报告/API、AgentMimic出现重复实验或成本披露后，复核实机成功率、时延与迁移收益。"
+  ],
+  "coverage": "主窗口：2026年12月9日10:11至12月10日10:16（UTC+8）。补充此前未覆盖的12月7—8日重要进展，逐条标明日期。"
+}
