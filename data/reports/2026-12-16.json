@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-16",
+  "edition": "9条 · 产品产业6条／研究3条",
+  "updated": "10:16",
+  "intro": "K15从咖啡制作线走到顾客桌边，门店能省下多少人力，要看忙时送完多少杯、店员接手多少次。在双足人形上，G1用动态切换把短动作完成次数从14次提高到28次，验收时值得单测从行走过渡到上楼的环节。Lento在同一组取放任务里耗时更短，却多失败了6轮，采购测试应把重试计入每次成功的成本。",
+  "items": [
+    {
+      "title": "门店试点｜国内｜无界动力K15在咖啡店端饮品、收空杯",
+      "date": "12月15日披露",
+      "body": "无界动力称，K15已在北京Grid Coffee东升科技园三期店试运营，负责端送饮品、擦桌和回收空杯。此前在七鲜咖啡，它主要配合制作线取放物品。如今要在顾客走动时端稳杯子，机器人会一边执行动作，一边调整下一步。门店尚未公布高峰期每小时服务单量、洒漏率和人工接管次数。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "雷峰网｜门店试点",
+          "url": "https://www.leiphone.com/category/industrynews/BF2vPBo0pnbRLQlU.html"
+        },
+        {
+          "label": "新浪科技｜门店任务",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-15/doc-inkefhim2124930.shtml"
+        }
+      ]
+    },
+    {
+      "title": "双足人形｜海外｜Digit 5定于明年1月首次面向公众现场演示",
+      "date": "12月15日公告",
+      "body": "Agility Robotics计划在2027年1月6日至9日的拉斯维加斯消费电子展（CES）现场展示Digit 5原型。公司9月已公布这款双足搬运机器人及可更换夹具设计，预计明年上半年开放早期使用，目标是年底前广泛供货。现场值得看的是连续搬运不同箱体时，换夹具和恢复作业要多久。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "Agility｜展期及供货计划",
+          "url": "https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027"
+        },
+        {
+          "label": "Agility｜原型规格",
+          "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale"
+        }
+      ]
+    },
+    {
+      "title": "家庭陪伴｜国内｜跃灵智伴称跃小灵已在京东开启预售",
+      "date": "12月14日报道 · 近72小时补充",
+      "body": "继公布预售计划后，跃灵智伴披露了京东众筹进展。跃小灵面向独居老人和异地子女，老人能直接用语音呼叫，家人可通过微信小程序查看实时画面、双向通话。此次未能独立核实京东商品页和发货情况。对家庭而言，后续更有参考价值的是告警误报频率和老人持续使用的情况。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "砍柴网｜预售及产品介绍",
+          "url": "https://news.ikanchai.com/2026/1214/674595.shtml"
+        }
+      ]
+    },
+    {
+      "title": "制造｜国内｜恒工精密拟把部分募资转向机器人柔性产线",
+      "date": "12月14日董事会审议，15日公告",
+      "body": "恒工精密修订可转债方案，将原来的高端零部件新材料扩产项目换成常熟机器人柔性产线。该线计划总投资6823.12万元，其中拟用募集资金3499万元，建设期24个月。项目要让多种型号共用生产设备，实际能否减少换线停工、提高小批量生产效率，还要等建成后验证。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "OFweek｜募资调整",
+          "url": "https://robot.ofweek.com/2026-12/ART-8321201-12003-30716831.html"
+        },
+        {
+          "label": "证券之星｜公告分项",
+          "url": "https://stock.stockstar.com/RB2026121500000762.shtml"
+        }
+      ]
+    },
+    {
+      "title": "仿真工具｜国内｜群核科技把一间实景厨房扩展成多种训练场景",
+      "date": "12月15日发布",
+      "body": "群核科技在杭州发布基于SpatialVerse的机器人训练方案。系统从实景重建厨房，识别微波炉门和把手，再配置摩擦力、转轴和活动范围。改变布局就能让机器人反复练习开门，减少人工重复建模。公司将任务设计、策略训练和独立评测工具列为后续计划。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "量子位｜场景重建实例",
+          "url": "https://www.qbitai.com/2026/12/517395.html"
+        },
+        {
+          "label": "群核科技｜英文发布稿",
+          "url": "https://www.prnewswire.com/news-releases/manycore-tech-unveils-real-to-sim-to-real-infrastructure-for-physical-ai-302967794.html"
+        }
+      ]
+    },
+    {
+      "title": "开发工具｜海外｜ABB让外部程序实时读取机器人位置、下发动作",
+      "date": "12月15日发布",
+      "body": "ABB推出OmniCore RobotDriver，支持通过Python、C++或机器人操作系统第二版（ROS 2）连接采用OmniCore控制器的工业机器人和协作机器人。开发者可用同一套接口记录遥操作示范，再让模型下发指令。部署前仍要在目标机型上测量通信延迟和动作偏差。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "ABB｜发布说明",
+          "url": "https://www.abb.com/global/en/news/141074/cstmr-abb-robotics-launches-omnicore-robotdriver-expanding-access-for-physical-ai-developers"
+        },
+        {
+          "label": "ABB｜接口文档",
+          "url": "https://www.abb.com/global/en/areas/robotics/products/controllers/omnicore/omnicore-robotdriver"
+        }
+      ]
+    },
+    {
+      "title": "运动控制｜海外｜宇树G1走路接上楼，MATCHA改善动作衔接",
+      "date": "12月15日北京时间提交预印本 · 近72小时补充",
+      "body": "亚马逊等团队让宇树G1按动作需要切换控制器，跟不上时可把参考动作往回调。走路接上楼等10段短动作，每段每种方法各测3次。MATCHA完成30次中的28次，按预先标好的分界切换只完成14次。真机配有保护架和人工急停，测的是动作衔接，尚不能推算自主爬楼成功率。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "MATCHA｜预印本附录D、表A23",
+          "url": "https://arxiv.org/html/2612.22832v1"
+        }
+      ]
+    },
+    {
+      "title": "操作研究｜国内｜Lento让机械臂更快完成一轮取放，但失败次数更多",
+      "date": "12月15日开源报道，预印本12月11日提交（UTC）",
+      "body": "正行创新等开源Lento 1.0，用仿真示范训练模型调用动作接口并纠偏。单臂Franka真机四类取放各测10轮，Lento平均每轮70.8秒，成功33轮。GPT-6 Astra平均165.9秒，成功39轮。两者接口不同，Lento用了8张H100，选型还要把重试和算力成本算进去。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "Lento｜预印本表3",
+          "url": "https://arxiv.org/html/2612.18627v1"
+        },
+        {
+          "label": "作者代码与模型入口",
+          "url": "https://github.com/RLinf/RPent"
+        }
+      ]
+    },
+    {
+      "title": "仿真研究｜国内｜影溯用仿真练抓放，真机换上陌生商品后40次成功32次",
+      "date": "12月14日开源报道及预印本提交 · 近72小时补充",
+      "body": "影溯科技开源InSpatio-R2S2R，重建真实桌面，用4400条仿真示范微调π0.5模型。以商品放入篮子为准，真机抓取训练见过的商品成功81次（共88次），换成未见商品成功32次（共40次）。这套流程能减少逐条遥操作示范，但仍需实物建模和标定。",
+      "analysis": "",
+      "sources": [
+        {
+          "label": "影溯｜预印本表3",
+          "url": "https://arxiv.org/html/2612.21930v1"
+        },
+        {
+          "label": "影溯｜代码及测试口径",
+          "url": "https://github.com/inspatio/InSpatio-R2S2R"
+        }
+      ]
+    }
+  ],
+  "followups": [
+    "Grid Coffee公布高峰运营数据时，核对每百次端送的洒漏和接管次数。跃小灵开始发货后，复查首批用户的误报和留用情况。",
+    "CES现场演示后，核对Digit 5能否连续换箱作业、是否需要人工复位，以及早期用户何时能收到设备。",
+    "有相同算力预算和动作接口的复测后，再比较Lento与对照模型每成功一单的总耗时和费用。"
+  ],
+  "coverage": "检索区间为12月15日10:24至12月16日10:16（UTC+8）。另补充近72小时的3条进展。部分公众号原文及京东商品页未能核实。"
+}
